@@ -1,0 +1,10 @@
+numpy
+pandas
+pyarrow
+fastapi
+uvicorn
+httpx
+pydantic
+streamlit>=1.50
+matplotlib
+pytest
